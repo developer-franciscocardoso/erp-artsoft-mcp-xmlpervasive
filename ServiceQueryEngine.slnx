@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/ServiceQueryEngine/ServiceQueryEngine.csproj" />
+    <Project Path="src/ServiceQueryEngine.OdbcWorker/ServiceQueryEngine.OdbcWorker.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/ServiceQueryEngine.Tests/ServiceQueryEngine.Tests.csproj" />
+  </Folder>
+</Solution>

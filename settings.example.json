@@ -1,0 +1,33 @@
+{
+  "mutationsEnabled": false,
+  "timeoutSeconds": 15,
+  "resultLimit": 100,
+  "inventoryTtlMinutes": 1440,
+  "schemaTtlMinutes": 15,
+  "timeZone": "Europe/Lisbon",
+  "projects": {},
+  "reads": {
+    "collectionMinutes": 30,
+    "connections": {}
+  },
+  "environments": {
+    "test": {
+      "enabled": false,
+      "adapter": "artsoft",
+      "baseUrl": "",
+      "usernameVariable": "SQE_TEST_USERNAME",
+      "passwordVariable": "SQE_TEST_PASSWORD",
+      "database": "",
+      "workDate": ""
+    },
+    "production": {
+      "enabled": false,
+      "adapter": "artsoft",
+      "baseUrl": "",
+      "usernameVariable": "SQE_PRODUCTION_USERNAME",
+      "passwordVariable": "SQE_PRODUCTION_PASSWORD",
+      "database": "",
+      "workDate": ""
+    }
+  }
+}

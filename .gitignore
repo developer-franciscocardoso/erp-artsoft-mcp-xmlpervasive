@@ -1,0 +1,14 @@
+**/bin/
+**/obj/
+artifacts/
+**/TestResults/
+**/__pycache__/
+*.pyc
+*.db
+*.db-shm
+*.db-wal
+*.db.locks/
+*.local.json
+.env*
+*.bak
+*.log
